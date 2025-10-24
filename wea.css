@@ -1,0 +1,160 @@
+body{
+    background-color: #01012A;
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    margin: 0px;
+}
+#top{
+    display: flex;
+    width: 100%;
+    height: 10%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#title{
+    padding: 50px;
+    color: white;
+    font-size: larger;
+}
+
+#units{
+    font-size:  larger;
+    color: white;
+    margin-right: 50px;
+    font-weight: bolder ;
+    background-color:#26263F;
+    border: 0px;
+    border-radius: 15px;
+    height: 35px;
+}
+
+#title2{
+    color: white;
+    text-align: center;
+    font-size: 65px;
+}
+
+#search{
+    display: flex;
+    justify-content: center;
+    gap: 20px
+
+}
+
+#sea{
+    border:0px;
+    border-radius: 10px;
+    width:650px;
+    height: 50px;
+    background-color: #242540;
+    font-size: 25px;
+    color: white;
+}
+
+#btn{
+    width: 125px;
+    height: 50px;
+    background-color: #95A3F2;
+    border: 0px;
+    border-radius: 15px;
+    font-size: 25px;
+    color: white;
+}
+
+#container{
+    display:flex;
+    padding: 25px;
+    height: 100%;
+    gap: 25px;
+
+}
+#left{
+    width: 75%;
+    display:flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+#right{
+    width: 25%;
+    background-color:#242540;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+#one{
+    display: flex;
+    background-image: linear-gradient(to right, #4451D3, #2F23A7);
+    height:25%;
+    width: 100%;
+    border-radius: 15px;
+    flex-direction: column;
+}
+
+#onechild{
+    height: 40%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 25px;
+    padding-right: 25px;
+    color: white;
+}
+
+#onechildtwo{
+    height: 40%;
+    padding-left: 25px;
+    color: white;
+}
+
+#two{
+    width:100%;
+    height: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.wea{
+    width: 24%;
+    height: 100%;
+    background-color: #323232;
+    border-radius: 15px;
+}
+
+#df{
+    color: white;
+    font-size: larger;
+}
+
+#three{
+    display: flex;
+    width: 100%;
+    height: 30%;
+    justify-content: space-between;
+}
+
+.week{
+    width: 13%;
+    height: 100%;
+    background-color: #323232;
+    border-radius: 10px;
+}
+
+
+.ryt{
+    background-color: #323232;
+    width: 100%;
+    height:9%;
+    border-radius: 10px;
+}   
+
+#topright{
+    background-color: #242540;
+}
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="wea.css">
+</head>
+<body>
+    <div id="top">
+        <h1 id="title">🌦️ Weather Now</h3>
+        <select id="units" name="units">
+              <option value="degree">⚙️units</option>
+            <option value="farenheit">Dark Theme</option>
+        </select>
+    </div>
+    <h1 id="title2">How's the sky looking today?</h1>
+    <div id="search"> 
+        <input id="sea" placeholder="   🔍︎ Search for a place..." type="text">
+        <button id="btn">Search</button>
+    </div>
+    <div id="container">
+        <div id="left">
+            <div id="one">
+                <div id="onechild">
+                    <h1 id="loc"></h1>
+                    <h1 id="temp"></h1>
+                </div>
+                <div id="onechildtwo">
+                    <h5 id="time"></h5>
+                </div>
+            </div>
+            <div id="two">
+                <div class="wea" id="2.1">
+                    <p id="aptemp">Feels Like..</p>
+                    <h1 id="tempapp">18</h1>
+                </div>
+                <div class="wea" id="2.2">
+                    <p id="humidity">Humidity</p>
+                    <h1 id="humi">46%</h1>
+                </div>
+                <div class="wea" id="2.3">
+                    <p id="wind">Wind Speed</p>
+                    <h1 id="ws">14 km/h</h1>
+                </div>
+                <div class="wea" id="2.4">
+                    <p id="pre">Precipitation</p>
+                    <h1 id="prec">0mm</h1>
+                </div> 
+            </div>
+            <p id="df">daily forecast</p>
+            <div id="three">
+                <div class="week" id="3.1">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                <div class="week" id="3.2">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                <div class="week" id="3.3">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                <div class="week" id="3.4">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                <div class="week" id="3.5">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                <div class="week" id="3.6">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                <div class="week" id="3.7">
+                    <p class="day">day</p>
+                    <h1 class="icon">icon</h1>
+                    <p class="minmaxtemp">temp</p>
+                </div>
+                
+            </div>
+
+        </div>
+        <div id="right">
+            <div class="ryt" id="topright"></div>
+            <div class="ryt" id="r1"></div>
+            <div class="ryt"  id="r2"></div>
+            <div class="ryt"  id="r3"></div>
+            <div class="ryt"  id="r4"></div>
+            <div class="ryt" id="r5"></div>
+            <div class="ryt" id="r6"></div>
+            <div class="ryt" id="r7"></div>
+            <div class="ryt" id="r8"></div>
+        </div>
+    </div>
+</body>
+<script src="main.js"></script>
+</html>
